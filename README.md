@@ -20,7 +20,7 @@
   <a href="mailto:info@aentech.it">info@aentech.it</a>
 </p>
 
-AENTech è uno studio di ingegneria di Greve in Chianti (FI) dedicato agli impianti fotovoltaici. Lavoriamo soprattutto per installatori, EPC e sviluppatori, e seguiamo anche privati e piccole imprese in Toscana e nel Centro Italia.
+AENTech è uno studio di ingegneria di Greve in Chianti (FI) dedicato principalmente agli impianti fotovoltaici. Lavoriamo soprattutto per installatori, EPC e sviluppatori, e seguiamo anche privati e piccole imprese in Toscana e nel Centro Italia.
 
 ### Servizi
 
@@ -60,7 +60,7 @@ Prezzo fisso, perimetro dell'incarico scritto nel preventivo, data di consegna c
   <a href="mailto:info@aentech.it">info@aentech.it</a>
 </p>
 
-AENTech is an engineering firm based in Greve in Chianti (Florence, Italy), focused on photovoltaic systems. We mainly work with installers, EPC contractors and developers, and we also assist homeowners and small businesses in Tuscany and Central Italy.
+AENTech is an engineering firm based in Greve in Chianti (Florence, Italy), mainly focused on photovoltaic systems. We mainly work with installers, EPC contractors and developers, and we also assist homeowners and small businesses in Tuscany and Central Italy.
 
 ### Services
 
