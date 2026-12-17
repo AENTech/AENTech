@@ -60,7 +60,7 @@ Prezzo fisso, perimetro dell'incarico scritto nel preventivo, data di consegna c
   <a href="mailto:info@aentech.it">info@aentech.it</a>
 </p>
 
-AENTech is an engineering firm based in Greve in Chianti (Florence, Italy), mainly focused on photovoltaic systems. We mainly work with installers, EPC contractors and developers, and we also assist homeowners and small businesses in Tuscany and Central Italy.
+AENTech is an engineering firm based in Greve in Chianti (Florence, Italy), mainly focused on photovoltaic systems. We work primarily with installers, EPC contractors and developers, and we also assist homeowners and small businesses in Tuscany and Central Italy.
 
 ### Services
 
